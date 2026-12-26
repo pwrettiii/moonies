@@ -21,8 +21,8 @@ export const commandAliases = {
     'send': 'pay',
 
     'ping': 'ping',
-    'help': 'help',
-    'h': 'help',
+    '<help>': 'help',
+    '<h>': 'help',
     'info': 'help',
 
     'ban': 'ban',
