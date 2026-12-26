@@ -27,7 +27,7 @@ export const commandAliases = {
 
     'ban': 'ban',
     'kick': 'kick',
-    'mute': 'timeout',
+    '<mute>': 'timeout',
     'warn': 'warn',
     'clear': 'purge',
     'purge': 'purge',
